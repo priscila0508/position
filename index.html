@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position no CSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <nav>
+                <ul>
+                    <li>
+                        <a href="">Home</a>
+                    </li>
+                    <li>
+                        <a href="#static">Position: static</a>
+                    </li>
+                    <li>
+                        <a href="#relative">Position: relative</a>
+                    </li>
+                    <li>
+                        <a href="#absolute">Position: absolute</a>
+                    </li>
+                    <li>
+                        <a href="#fixed">Position: fixed</a>
+                    </li>
+                </ul>
+            </nav>
+            <h1>Position no CSS</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="main-container">
+            <section id="static">
+                <h2>Position: static</h2>
+                <p>O valor <strong>static</strong> é o padrão da propriedade position no CSS. Isso significa que o elemento segue o fluxo normal da página, ou seja, ele aparece exatamente na ordem em que foi escrito no código HTML, sem nenhum tipo de posicionamento especial. Quando um elemento está com position: static, as propriedades <strong>top, right, bottom e left</strong> não têm efeito sobre ele.
+
+                    <strong>Em outras palavras, o navegador posiciona o elemento automaticamente</strong>, de acordo com a estrutura da página, sem permitir ajustes manuais de posição.
+                    
+                    Por exemplo, um parágrafo ou uma imagem que não têm nenhuma configuração especial de posicionamento são, por padrão, elementos estáticos. Eles ficam um abaixo do outro, respeitando as margens e o espaço natural da página.</p>
+            </section>
+
+            <section id="relative">
+                <h2>Position: relative</h2>
+                <p>O valor <strong>relative</strong> da propriedade position em CSS significa que o elemento permanece no fluxo normal da página, mas pode ser deslocado em relação à sua posição original.
+
+                    Ou seja, ele ocupa o mesmo espaço de antes, mas pode ser movido um pouco para cima, para baixo, para a esquerda ou para a direita usando as propriedades <strong>top, right, bottom e left</strong>.
+                    
+                    Mesmo quando é deslocado, o espaço original do elemento continua reservado — isso quer dizer que os outros elementos da página ainda o “enxergam” no lugar de origem, não no novo ponto para onde ele foi movido.
+                    
+                    Por exemplo, se um elemento tiver <strong>position: relative; top: 20px;</strong>, ele vai parecer ter descido 20 pixels, mas os outros elementos continuarão organizados como se ele ainda estivesse na posição inicial.</p>
+
+                <div></div>
+                <div class="blue"></div>
+                <div></div>
+
+            </section>
+
+            <section id="absolute">
+                <h2>Position: absolute</h2>
+                <p>O valor <strong>absolute</strong> da propriedade position em CSS faz com que o elemento saia completamente do fluxo normal da página. Isso significa que ele não ocupa mais espaço e não afeta a posição dos outros elementos.
+
+                    Quando um elemento tem <strong> position: absolute</strong>, ele é posicionado em relação ao seu ancestral mais próximo que também tenha uma posição definida (ou seja, um elemento pai com position: relative, absolute, fixed ou sticky).
+                    Se não existir nenhum elemento pai posicionado, ele será posicionado em relação à página inteira (ao elemento html ou body).
+                    
+                    Com o <strong>position: absolute</strong>, você pode usar as propriedades <strong>top, right, bottom e left</strong> para definir exatamente onde o elemento deve aparecer dentro do seu contêiner.
+                    
+                    Por exemplo, se um elemento tiver <strong>position: absolute; top: 10px; left: 20px;</strong>, ele será deslocado 10 pixels a partir do topo e 20 pixels a partir da esquerda do elemento pai posicionado (ou da página, se não houver pai posicionado).</p>
+
+                <div></div>
+                <div class="blue"></div>
+                <div></div>
+
+            </section>
+
+            <section id="fixed">
+                <h2>Position: fixed</h2>
+                <p>O valor <strong>fixed</strong> da propriedade position em CSS faz com que <strong>o elemento fique fixo em um ponto específico da tela</strong>, independente da rolagem da página.
+
+                    Isso significa que, mesmo que o usuário role o conteúdo para cima ou para baixo, o elemento permanece sempre visível na mesma posição da janela do navegador.
+                    
+                    Um elemento com position: fixed é retirado do fluxo normal da página, ou seja, ele não ocupa espaço e não afeta a posição dos outros elementos — funciona de forma parecida com o position: absolute, mas com uma diferença importante: o fixed é sempre posicionado em relação à janela de visualização (viewport), e não em relação a outro elemento.
+                    
+                    Você pode definir a posição exata dele na tela usando as propriedades <strong>top, right, bottom e left</strong>.
+                    
+                    Por exemplo, se um elemento tiver <strong>position: fixed; bottom: 10px; right: 10px;</strong>, ele ficará preso no canto inferior direito da tela, mesmo quando o usuário rolar a página.</p>
+
+                    <div></div>
+                    <div class="blue"></div>
+                    <div></div>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>
